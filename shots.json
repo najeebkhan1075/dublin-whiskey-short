@@ -1,0 +1,86 @@
+{
+ "duration_s": 66.476,
+ "flash": [
+  119,
+  123
+ ],
+ "fps": 30,
+ "note": "1 hook burning river golden, 2 Malone warehouse day barrels, 3 fire breaks out, 4 barrels burst pour, 5 river six inches houses alight, 6 pigs warn escape crowds gather, 7 scooping caps bowls, 8 cask strength giant barrel, 9 oil-on-puddle analogy bucket, 10 Ingram sand dam, 11 seep manure ash tannery dam, 12 soaked up fire out, 13 consequence plain charred, 14 fire safety rebuilt day, 15 quiet street callback golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 119
+  },
+  {
+   "id": 2,
+   "a": 119,
+   "b": 307
+  },
+  {
+   "id": 3,
+   "a": 307,
+   "b": 412
+  },
+  {
+   "id": 4,
+   "a": 412,
+   "b": 542
+  },
+  {
+   "id": 5,
+   "a": 542,
+   "b": 665
+  },
+  {
+   "id": 6,
+   "a": 665,
+   "b": 851
+  },
+  {
+   "id": 7,
+   "a": 851,
+   "b": 957
+  },
+  {
+   "id": 8,
+   "a": 957,
+   "b": 1088
+  },
+  {
+   "id": 9,
+   "a": 1088,
+   "b": 1236
+  },
+  {
+   "id": 10,
+   "a": 1236,
+   "b": 1353
+  },
+  {
+   "id": 11,
+   "a": 1353,
+   "b": 1493
+  },
+  {
+   "id": 12,
+   "a": 1493,
+   "b": 1589
+  },
+  {
+   "id": 13,
+   "a": 1589,
+   "b": 1747
+  },
+  {
+   "id": 14,
+   "a": 1747,
+   "b": 1894
+  },
+  {
+   "id": 15,
+   "a": 1894,
+   "b": 1994
+  }
+ ]
+}

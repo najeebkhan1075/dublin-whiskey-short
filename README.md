@@ -1,0 +1,4 @@
+# Dublin Whiskey Fire short
+Queue 5 #29 (LAST) cartoon 3D short: Dublin Whiskey Fire (1875) — Malone's bonded warehouse in the Liberties, 5,000 barrels, a burning river of whiskey six inches deep, pigs warning neighbours, crowds scooping with caps and bowls, Captain Ingram's sand then manure/ash/tannery dams, fire out by four. 35 houses destroyed; 13 people died of alcohol poisoning, none burned — stated plainly, no mocking, no drinking shown.
+Composition DublinWhiskeyShort, 1994 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/dublin-whiskey-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/dublin-whiskey-short (no workflow files in repo push).

@@ -1,0 +1,140 @@
+{
+ "full_duration": 66.476042,
+ "sentence_sum_raw": 69.563456,
+ "scale": 0.9556172999800355,
+ "sentences": [
+  {
+   "sentence": "A river of burning whiskey ran through Dublin, and nobody died in the flames.",
+   "start": 0,
+   "end": 3.983,
+   "duration": 3.983,
+   "words": 14
+  },
+  {
+   "sentence": "On the eighteenth of June, eighteen seventy-five, Malone's bonded warehouse in the Liberties held five thousand barrels of whiskey.",
+   "start": 3.983,
+   "end": 10.234,
+   "duration": 6.251,
+   "words": 19
+  },
+  {
+   "sentence": "That night, fire broke out inside, for a reason that was never found.",
+   "start": 10.234,
+   "end": 13.748,
+   "duration": 3.514,
+   "words": 13
+  },
+  {
+   "sentence": "By half past nine, heated barrels were bursting, pouring whiskey through the doors and windows.",
+   "start": 13.748,
+   "end": 18.069,
+   "duration": 4.321,
+   "words": 15
+  },
+  {
+   "sentence": "It flowed six inches deep down narrow streets, setting houses alight as it went.",
+   "start": 18.069,
+   "end": 22.162,
+   "duration": 4.093,
+   "words": 14
+  },
+  {
+   "sentence": "Luckily, squealing pigs warned the neighbours, and families escaped in time.",
+   "start": 22.162,
+   "end": 25.817,
+   "duration": 3.655,
+   "words": 11
+  },
+  {
+   "sentence": "Unluckily, crowds gathered beside the burning stream.",
+   "start": 25.817,
+   "end": 28.371,
+   "duration": 2.554,
+   "words": 7
+  },
+  {
+   "sentence": "Some scooped it up in caps, bowls, and whatever vessel came to hand.",
+   "start": 28.371,
+   "end": 31.904,
+   "duration": 3.533,
+   "words": 13
+  },
+  {
+   "sentence": "But this was undiluted, cask-strength whiskey, far stronger than an ordinary drink.",
+   "start": 31.904,
+   "end": 36.267,
+   "duration": 4.363,
+   "words": 12
+  },
+  {
+   "sentence": "Water could not stop it.",
+   "start": 36.267,
+   "end": 37.946,
+   "duration": 1.679,
+   "words": 5
+  },
+  {
+   "sentence": "Like oil on a puddle, the spirit floated and carried the fire onward.",
+   "start": 37.946,
+   "end": 41.201,
+   "duration": 3.255,
+   "words": 13
+  },
+  {
+   "sentence": "Captain Ingram's fifteen firefighters dammed the stream with sand and gravel.",
+   "start": 41.201,
+   "end": 45.088,
+   "duration": 3.887,
+   "words": 11
+  },
+  {
+   "sentence": "The whiskey seeped through, so they built dams of manure, ash, and tannery waste instead.",
+   "start": 45.088,
+   "end": 49.783,
+   "duration": 4.695,
+   "words": 15
+  },
+  {
+   "sentence": "That soaked up the spirit, and by four in the morning the fire was out.",
+   "start": 49.783,
+   "end": 52.983,
+   "duration": 3.2,
+   "words": 15
+  },
+  {
+   "sentence": "Thirty-five houses were destroyed.",
+   "start": 52.983,
+   "end": 54.653,
+   "duration": 1.67,
+   "words": 4
+  },
+  {
+   "sentence": "Thirteen people died of alcohol poisoning.",
+   "start": 54.653,
+   "end": 56.784,
+   "duration": 2.131,
+   "words": 6
+  },
+  {
+   "sentence": "None of them had burned.",
+   "start": 56.784,
+   "end": 58.233,
+   "duration": 1.449,
+   "words": 5
+  },
+  {
+   "sentence": "Dublin tightened its fire safety afterwards, so a warehouse could never be left so unguarded again.",
+   "start": 58.233,
+   "end": 63.142,
+   "duration": 4.909,
+   "words": 16
+  },
+  {
+   "sentence": "The flames were stopped that night, but the river had already done its harm.",
+   "start": 63.142,
+   "end": 66.476,
+   "duration": 3.334,
+   "words": 14
+  }
+ ]
+}

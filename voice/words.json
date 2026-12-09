@@ -1,0 +1,1112 @@
+[
+ {
+  "word": "A",
+  "start": 0,
+  "end": 0.089
+ },
+ {
+  "word": "river",
+  "start": 0.129,
+  "end": 0.395
+ },
+ {
+  "word": "of",
+  "start": 0.435,
+  "end": 0.568
+ },
+ {
+  "word": "burning",
+  "start": 0.608,
+  "end": 0.964
+ },
+ {
+  "word": "whiskey",
+  "start": 1.004,
+  "end": 1.359
+ },
+ {
+  "word": "ran",
+  "start": 1.399,
+  "end": 1.576
+ },
+ {
+  "word": "through",
+  "start": 1.616,
+  "end": 1.971
+ },
+ {
+  "word": "Dublin,",
+  "start": 2.011,
+  "end": 2.367
+ },
+ {
+  "word": "and",
+  "start": 2.407,
+  "end": 2.584
+ },
+ {
+  "word": "nobody",
+  "start": 2.624,
+  "end": 2.935
+ },
+ {
+  "word": "died",
+  "start": 2.975,
+  "end": 3.197
+ },
+ {
+  "word": "in",
+  "start": 3.237,
+  "end": 3.37
+ },
+ {
+  "word": "the",
+  "start": 3.41,
+  "end": 3.588
+ },
+ {
+  "word": "flames.",
+  "start": 3.628,
+  "end": 3.983
+ },
+ {
+  "word": "On",
+  "start": 3.983,
+  "end": 4.109
+ },
+ {
+  "word": "the",
+  "start": 4.149,
+  "end": 4.316
+ },
+ {
+  "word": "eighteenth",
+  "start": 4.356,
+  "end": 4.817
+ },
+ {
+  "word": "of",
+  "start": 4.857,
+  "end": 4.983
+ },
+ {
+  "word": "June,",
+  "start": 5.023,
+  "end": 5.274
+ },
+ {
+  "word": "eighteen",
+  "start": 5.314,
+  "end": 5.691
+ },
+ {
+  "word": "seventy-five,",
+  "start": 5.731,
+  "end": 6.318
+ },
+ {
+  "word": "Malone's",
+  "start": 6.358,
+  "end": 6.735
+ },
+ {
+  "word": "bonded",
+  "start": 6.775,
+  "end": 7.069
+ },
+ {
+  "word": "warehouse",
+  "start": 7.109,
+  "end": 7.528
+ },
+ {
+  "word": "in",
+  "start": 7.568,
+  "end": 7.693
+ },
+ {
+  "word": "the",
+  "start": 7.733,
+  "end": 7.901
+ },
+ {
+  "word": "Liberties",
+  "start": 7.941,
+  "end": 8.36
+ },
+ {
+  "word": "held",
+  "start": 8.4,
+  "end": 8.609
+ },
+ {
+  "word": "five",
+  "start": 8.649,
+  "end": 8.859
+ },
+ {
+  "word": "thousand",
+  "start": 8.899,
+  "end": 9.276
+ },
+ {
+  "word": "barrels",
+  "start": 9.316,
+  "end": 9.651
+ },
+ {
+  "word": "of",
+  "start": 9.691,
+  "end": 9.817
+ },
+ {
+  "word": "whiskey.",
+  "start": 9.857,
+  "end": 10.234
+ },
+ {
+  "word": "That",
+  "start": 10.234,
+  "end": 10.451
+ },
+ {
+  "word": "night,",
+  "start": 10.491,
+  "end": 10.794
+ },
+ {
+  "word": "fire",
+  "start": 10.834,
+  "end": 11.051
+ },
+ {
+  "word": "broke",
+  "start": 11.091,
+  "end": 11.351
+ },
+ {
+  "word": "out",
+  "start": 11.391,
+  "end": 11.564
+ },
+ {
+  "word": "inside,",
+  "start": 11.604,
+  "end": 11.951
+ },
+ {
+  "word": "for",
+  "start": 11.991,
+  "end": 12.164
+ },
+ {
+  "word": "a",
+  "start": 12.204,
+  "end": 12.291
+ },
+ {
+  "word": "reason",
+  "start": 12.331,
+  "end": 12.634
+ },
+ {
+  "word": "that",
+  "start": 12.674,
+  "end": 12.891
+ },
+ {
+  "word": "was",
+  "start": 12.931,
+  "end": 13.105
+ },
+ {
+  "word": "never",
+  "start": 13.145,
+  "end": 13.405
+ },
+ {
+  "word": "found.",
+  "start": 13.445,
+  "end": 13.748
+ },
+ {
+  "word": "By",
+  "start": 13.748,
+  "end": 13.866
+ },
+ {
+  "word": "half",
+  "start": 13.906,
+  "end": 14.101
+ },
+ {
+  "word": "past",
+  "start": 14.141,
+  "end": 14.337
+ },
+ {
+  "word": "nine,",
+  "start": 14.377,
+  "end": 14.612
+ },
+ {
+  "word": "heated",
+  "start": 14.652,
+  "end": 14.926
+ },
+ {
+  "word": "barrels",
+  "start": 14.966,
+  "end": 15.28
+ },
+ {
+  "word": "were",
+  "start": 15.32,
+  "end": 15.516
+ },
+ {
+  "word": "bursting,",
+  "start": 15.556,
+  "end": 15.947
+ },
+ {
+  "word": "pouring",
+  "start": 15.987,
+  "end": 16.301
+ },
+ {
+  "word": "whiskey",
+  "start": 16.341,
+  "end": 16.654
+ },
+ {
+  "word": "through",
+  "start": 16.694,
+  "end": 17.008
+ },
+ {
+  "word": "the",
+  "start": 17.048,
+  "end": 17.204
+ },
+ {
+  "word": "doors",
+  "start": 17.244,
+  "end": 17.479
+ },
+ {
+  "word": "and",
+  "start": 17.519,
+  "end": 17.676
+ },
+ {
+  "word": "windows.",
+  "start": 17.716,
+  "end": 18.069
+ },
+ {
+  "word": "It",
+  "start": 18.069,
+  "end": 18.201
+ },
+ {
+  "word": "flowed",
+  "start": 18.241,
+  "end": 18.55
+ },
+ {
+  "word": "six",
+  "start": 18.59,
+  "end": 18.766
+ },
+ {
+  "word": "inches",
+  "start": 18.806,
+  "end": 19.115
+ },
+ {
+  "word": "deep",
+  "start": 19.155,
+  "end": 19.376
+ },
+ {
+  "word": "down",
+  "start": 19.416,
+  "end": 19.636
+ },
+ {
+  "word": "narrow",
+  "start": 19.676,
+  "end": 19.985
+ },
+ {
+  "word": "streets,",
+  "start": 20.025,
+  "end": 20.422
+ },
+ {
+  "word": "setting",
+  "start": 20.462,
+  "end": 20.815
+ },
+ {
+  "word": "houses",
+  "start": 20.855,
+  "end": 21.164
+ },
+ {
+  "word": "alight",
+  "start": 21.204,
+  "end": 21.513
+ },
+ {
+  "word": "as",
+  "start": 21.553,
+  "end": 21.685
+ },
+ {
+  "word": "it",
+  "start": 21.725,
+  "end": 21.857
+ },
+ {
+  "word": "went.",
+  "start": 21.897,
+  "end": 22.162
+ },
+ {
+  "word": "Luckily,",
+  "start": 22.162,
+  "end": 22.542
+ },
+ {
+  "word": "squealing",
+  "start": 22.582,
+  "end": 23.005
+ },
+ {
+  "word": "pigs",
+  "start": 23.045,
+  "end": 23.257
+ },
+ {
+  "word": "warned",
+  "start": 23.297,
+  "end": 23.592
+ },
+ {
+  "word": "the",
+  "start": 23.632,
+  "end": 23.802
+ },
+ {
+  "word": "neighbours,",
+  "start": 23.842,
+  "end": 24.349
+ },
+ {
+  "word": "and",
+  "start": 24.389,
+  "end": 24.558
+ },
+ {
+  "word": "families",
+  "start": 24.598,
+  "end": 24.978
+ },
+ {
+  "word": "escaped",
+  "start": 25.018,
+  "end": 25.357
+ },
+ {
+  "word": "in",
+  "start": 25.397,
+  "end": 25.523
+ },
+ {
+  "word": "time.",
+  "start": 25.563,
+  "end": 25.817
+ },
+ {
+  "word": "Unluckily,",
+  "start": 25.817,
+  "end": 26.288
+ },
+ {
+  "word": "crowds",
+  "start": 26.328,
+  "end": 26.628
+ },
+ {
+  "word": "gathered",
+  "start": 26.668,
+  "end": 27.054
+ },
+ {
+  "word": "beside",
+  "start": 27.094,
+  "end": 27.394
+ },
+ {
+  "word": "the",
+  "start": 27.434,
+  "end": 27.605
+ },
+ {
+  "word": "burning",
+  "start": 27.645,
+  "end": 27.988
+ },
+ {
+  "word": "stream.",
+  "start": 28.028,
+  "end": 28.371
+ },
+ {
+  "word": "Some",
+  "start": 28.371,
+  "end": 28.592
+ },
+ {
+  "word": "scooped",
+  "start": 28.632,
+  "end": 28.986
+ },
+ {
+  "word": "it",
+  "start": 29.026,
+  "end": 29.159
+ },
+ {
+  "word": "up",
+  "start": 29.199,
+  "end": 29.332
+ },
+ {
+  "word": "in",
+  "start": 29.372,
+  "end": 29.504
+ },
+ {
+  "word": "caps,",
+  "start": 29.544,
+  "end": 29.81
+ },
+ {
+  "word": "bowls,",
+  "start": 29.85,
+  "end": 30.16
+ },
+ {
+  "word": "and",
+  "start": 30.2,
+  "end": 30.377
+ },
+ {
+  "word": "whatever",
+  "start": 30.417,
+  "end": 30.815
+ },
+ {
+  "word": "vessel",
+  "start": 30.855,
+  "end": 31.165
+ },
+ {
+  "word": "came",
+  "start": 31.205,
+  "end": 31.426
+ },
+ {
+  "word": "to",
+  "start": 31.466,
+  "end": 31.599
+ },
+ {
+  "word": "hand.",
+  "start": 31.639,
+  "end": 31.904
+ },
+ {
+  "word": "But",
+  "start": 31.904,
+  "end": 32.091
+ },
+ {
+  "word": "this",
+  "start": 32.131,
+  "end": 32.364
+ },
+ {
+  "word": "was",
+  "start": 32.404,
+  "end": 32.591
+ },
+ {
+  "word": "undiluted,",
+  "start": 32.631,
+  "end": 33.145
+ },
+ {
+  "word": "cask-strength",
+  "start": 33.185,
+  "end": 33.839
+ },
+ {
+  "word": "whiskey,",
+  "start": 33.879,
+  "end": 34.299
+ },
+ {
+  "word": "far",
+  "start": 34.339,
+  "end": 34.526
+ },
+ {
+  "word": "stronger",
+  "start": 34.566,
+  "end": 34.986
+ },
+ {
+  "word": "than",
+  "start": 35.026,
+  "end": 35.26
+ },
+ {
+  "word": "an",
+  "start": 35.3,
+  "end": 35.44
+ },
+ {
+  "word": "ordinary",
+  "start": 35.48,
+  "end": 35.9
+ },
+ {
+  "word": "drink.",
+  "start": 35.94,
+  "end": 36.267
+ },
+ {
+  "word": "Water",
+  "start": 36.267,
+  "end": 36.632
+ },
+ {
+  "word": "could",
+  "start": 36.672,
+  "end": 37.036
+ },
+ {
+  "word": "not",
+  "start": 37.076,
+  "end": 37.319
+ },
+ {
+  "word": "stop",
+  "start": 37.359,
+  "end": 37.663
+ },
+ {
+  "word": "it.",
+  "start": 37.703,
+  "end": 37.946
+ },
+ {
+  "word": "Like",
+  "start": 37.946,
+  "end": 38.144
+ },
+ {
+  "word": "oil",
+  "start": 38.184,
+  "end": 38.343
+ },
+ {
+  "word": "on",
+  "start": 38.383,
+  "end": 38.502
+ },
+ {
+  "word": "a",
+  "start": 38.542,
+  "end": 38.621
+ },
+ {
+  "word": "puddle,",
+  "start": 38.661,
+  "end": 38.978
+ },
+ {
+  "word": "the",
+  "start": 39.018,
+  "end": 39.177
+ },
+ {
+  "word": "spirit",
+  "start": 39.217,
+  "end": 39.494
+ },
+ {
+  "word": "floated",
+  "start": 39.534,
+  "end": 39.851
+ },
+ {
+  "word": "and",
+  "start": 39.891,
+  "end": 40.05
+ },
+ {
+  "word": "carried",
+  "start": 40.09,
+  "end": 40.407
+ },
+ {
+  "word": "the",
+  "start": 40.447,
+  "end": 40.606
+ },
+ {
+  "word": "fire",
+  "start": 40.646,
+  "end": 40.844
+ },
+ {
+  "word": "onward.",
+  "start": 40.884,
+  "end": 41.201
+ },
+ {
+  "word": "Captain",
+  "start": 41.201,
+  "end": 41.559
+ },
+ {
+  "word": "Ingram's",
+  "start": 41.599,
+  "end": 42.001
+ },
+ {
+  "word": "fifteen",
+  "start": 42.041,
+  "end": 42.399
+ },
+ {
+  "word": "firefighters",
+  "start": 42.439,
+  "end": 43.02
+ },
+ {
+  "word": "dammed",
+  "start": 43.06,
+  "end": 43.373
+ },
+ {
+  "word": "the",
+  "start": 43.413,
+  "end": 43.592
+ },
+ {
+  "word": "stream",
+  "start": 43.632,
+  "end": 43.944
+ },
+ {
+  "word": "with",
+  "start": 43.984,
+  "end": 44.208
+ },
+ {
+  "word": "sand",
+  "start": 44.248,
+  "end": 44.472
+ },
+ {
+  "word": "and",
+  "start": 44.512,
+  "end": 44.69
+ },
+ {
+  "word": "gravel.",
+  "start": 44.73,
+  "end": 45.088
+ },
+ {
+  "word": "The",
+  "start": 45.088,
+  "end": 45.272
+ },
+ {
+  "word": "whiskey",
+  "start": 45.312,
+  "end": 45.679
+ },
+ {
+  "word": "seeped",
+  "start": 45.719,
+  "end": 46.041
+ },
+ {
+  "word": "through,",
+  "start": 46.081,
+  "end": 46.494
+ },
+ {
+  "word": "so",
+  "start": 46.534,
+  "end": 46.672
+ },
+ {
+  "word": "they",
+  "start": 46.712,
+  "end": 46.942
+ },
+ {
+  "word": "built",
+  "start": 46.982,
+  "end": 47.258
+ },
+ {
+  "word": "dams",
+  "start": 47.298,
+  "end": 47.527
+ },
+ {
+  "word": "of",
+  "start": 47.567,
+  "end": 47.705
+ },
+ {
+  "word": "manure,",
+  "start": 47.745,
+  "end": 48.113
+ },
+ {
+  "word": "ash,",
+  "start": 48.153,
+  "end": 48.382
+ },
+ {
+  "word": "and",
+  "start": 48.422,
+  "end": 48.606
+ },
+ {
+  "word": "tannery",
+  "start": 48.646,
+  "end": 49.014
+ },
+ {
+  "word": "waste",
+  "start": 49.054,
+  "end": 49.329
+ },
+ {
+  "word": "instead.",
+  "start": 49.369,
+  "end": 49.783
+ },
+ {
+  "word": "That",
+  "start": 49.783,
+  "end": 49.966
+ },
+ {
+  "word": "soaked",
+  "start": 50.006,
+  "end": 50.263
+ },
+ {
+  "word": "up",
+  "start": 50.303,
+  "end": 50.413
+ },
+ {
+  "word": "the",
+  "start": 50.453,
+  "end": 50.6
+ },
+ {
+  "word": "spirit,",
+  "start": 50.64,
+  "end": 50.933
+ },
+ {
+  "word": "and",
+  "start": 50.973,
+  "end": 51.12
+ },
+ {
+  "word": "by",
+  "start": 51.16,
+  "end": 51.27
+ },
+ {
+  "word": "four",
+  "start": 51.31,
+  "end": 51.493
+ },
+ {
+  "word": "in",
+  "start": 51.533,
+  "end": 51.643
+ },
+ {
+  "word": "the",
+  "start": 51.683,
+  "end": 51.83
+ },
+ {
+  "word": "morning",
+  "start": 51.87,
+  "end": 52.163
+ },
+ {
+  "word": "the",
+  "start": 52.203,
+  "end": 52.35
+ },
+ {
+  "word": "fire",
+  "start": 52.39,
+  "end": 52.573
+ },
+ {
+  "word": "was",
+  "start": 52.613,
+  "end": 52.76
+ },
+ {
+  "word": "out.",
+  "start": 52.8,
+  "end": 52.983
+ },
+ {
+  "word": "Thirty-five",
+  "start": 52.983,
+  "end": 53.514
+ },
+ {
+  "word": "houses",
+  "start": 53.554,
+  "end": 53.864
+ },
+ {
+  "word": "were",
+  "start": 53.904,
+  "end": 54.126
+ },
+ {
+  "word": "destroyed.",
+  "start": 54.166,
+  "end": 54.653
+ },
+ {
+  "word": "Thirteen",
+  "start": 54.653,
+  "end": 55.057
+ },
+ {
+  "word": "people",
+  "start": 55.097,
+  "end": 55.412
+ },
+ {
+  "word": "died",
+  "start": 55.452,
+  "end": 55.676
+ },
+ {
+  "word": "of",
+  "start": 55.716,
+  "end": 55.851
+ },
+ {
+  "word": "alcohol",
+  "start": 55.891,
+  "end": 56.25
+ },
+ {
+  "word": "poisoning.",
+  "start": 56.29,
+  "end": 56.784
+ },
+ {
+  "word": "None",
+  "start": 56.784,
+  "end": 57.042
+ },
+ {
+  "word": "of",
+  "start": 57.082,
+  "end": 57.236
+ },
+ {
+  "word": "them",
+  "start": 57.276,
+  "end": 57.534
+ },
+ {
+  "word": "had",
+  "start": 57.574,
+  "end": 57.781
+ },
+ {
+  "word": "burned.",
+  "start": 57.821,
+  "end": 58.233
+ },
+ {
+  "word": "Dublin",
+  "start": 58.233,
+  "end": 58.535
+ },
+ {
+  "word": "tightened",
+  "start": 58.575,
+  "end": 59.006
+ },
+ {
+  "word": "its",
+  "start": 59.046,
+  "end": 59.218
+ },
+ {
+  "word": "fire",
+  "start": 59.258,
+  "end": 59.473
+ },
+ {
+  "word": "safety",
+  "start": 59.513,
+  "end": 59.815
+ },
+ {
+  "word": "afterwards,",
+  "start": 59.855,
+  "end": 60.372
+ },
+ {
+  "word": "so",
+  "start": 60.412,
+  "end": 60.541
+ },
+ {
+  "word": "a",
+  "start": 60.581,
+  "end": 60.667
+ },
+ {
+  "word": "warehouse",
+  "start": 60.707,
+  "end": 61.138
+ },
+ {
+  "word": "could",
+  "start": 61.178,
+  "end": 61.437
+ },
+ {
+  "word": "never",
+  "start": 61.477,
+  "end": 61.735
+ },
+ {
+  "word": "be",
+  "start": 61.775,
+  "end": 61.905
+ },
+ {
+  "word": "left",
+  "start": 61.945,
+  "end": 62.16
+ },
+ {
+  "word": "so",
+  "start": 62.2,
+  "end": 62.329
+ },
+ {
+  "word": "unguarded",
+  "start": 62.369,
+  "end": 62.8
+ },
+ {
+  "word": "again.",
+  "start": 62.84,
+  "end": 63.142
+ },
+ {
+  "word": "The",
+  "start": 63.142,
+  "end": 63.288
+ },
+ {
+  "word": "flames",
+  "start": 63.328,
+  "end": 63.584
+ },
+ {
+  "word": "were",
+  "start": 63.624,
+  "end": 63.807
+ },
+ {
+  "word": "stopped",
+  "start": 63.847,
+  "end": 64.139
+ },
+ {
+  "word": "that",
+  "start": 64.179,
+  "end": 64.362
+ },
+ {
+  "word": "night,",
+  "start": 64.402,
+  "end": 64.658
+ },
+ {
+  "word": "but",
+  "start": 64.698,
+  "end": 64.844
+ },
+ {
+  "word": "the",
+  "start": 64.884,
+  "end": 65.03
+ },
+ {
+  "word": "river",
+  "start": 65.07,
+  "end": 65.289
+ },
+ {
+  "word": "had",
+  "start": 65.329,
+  "end": 65.475
+ },
+ {
+  "word": "already",
+  "start": 65.515,
+  "end": 65.808
+ },
+ {
+  "word": "done",
+  "start": 65.848,
+  "end": 66.031
+ },
+ {
+  "word": "its",
+  "start": 66.071,
+  "end": 66.217
+ },
+ {
+  "word": "harm.",
+  "start": 66.257,
+  "end": 66.476
+ }
+]
